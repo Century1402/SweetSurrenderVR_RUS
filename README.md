@@ -9,7 +9,7 @@
 - **Устойчивость к обновлениям:** все файлы работают через загрузчик BepInEx и не изменяют оригинальные ресурсы игры.
 
 ## Установка
-1. Скачайте актуальный архив со страницы [Releases]([ВАША_ССЫЛКА_НА_RELEASES](https://github.com/Century1402/SweetSurrenderVR_RUS/releases)).
+1. Скачайте актуальный архив со страницы [Releases](https://github.com/Century1402/SweetSurrenderVR_RUS/releases)
 2. Откройте корневую папку установленной игры (`Steam -> Sweet Surrender VR -> Управление -> Просмотреть локальные файлы`).
 3. Распакуйте содержимое архива (`BepInEx/`, `winhttp.dll`, `doorstop_config.ini`) в папку с игрой с заменой файлов.
 4. Запустите игру.
